@@ -13,6 +13,6 @@ Follow the readme to setup project to your local development environment.
 * Backend  -> nodeJS
 * CLI      -> Python
 
-##Codeforces API 
+## Codeforces API 
 
 [https://codeforces.com/apiHelp](https://codeforces.com/apiHelp) Contains information on the codeforces API

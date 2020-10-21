@@ -9,9 +9,9 @@ Follow the readme to setup project to your local development environment.
 
 ## Tech Stack
 
-Frontend -> reactJS
-Backend  -> nodeJS
-CLI      -> Python
+* Frontend -> reactJS
+* Backend  -> nodeJS
+* CLI      -> Python
 
 ##Codeforces API 
 
